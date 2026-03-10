@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Debate Trainer</title>
+    <meta name="description" content="Generate arguments, questions, and summaries for any debate topic using AI.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-gradient"></div>
+    <main class="container">
+        <header>
+            <h1>AI Debate Trainer</h1>
+            <p>Master any topic. Enter a subject below to generate balanced arguments, discussion questions, and an objective summary.</p>
+        </header>
+
+        <section class="input-section glass-panel">
+            <form id="debate-form">
+                <div class="input-group">
+                    <input type="text" id="topic-input" placeholder="e.g., Universal Basic Income, Artificial Intelligence..." required autocomplete="off">
+                    <button type="submit" id="submit-btn" aria-label="Generate Arguments">
+                        <span class="btn-text">Generate</span>
+                        <div class="spinner hidden" id="loading-spinner"></div>
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section id="results-section" class="results-section hidden">
+            <div class="grid-layout">
+                <div class="card glass-panel summary-card">
+                    <div class="card-header">
+                        <span class="icon">📝</span>
+                        <h2>Neutral Summary</h2>
+                    </div>
+                    <div id="summary-content" class="card-content"></div>
+                </div>
+
+                <div class="card glass-panel pro-card">
+                    <div class="card-header">
+                        <span class="icon pro-icon">👍</span>
+                        <h2>Arguments For</h2>
+                    </div>
+                    <ul id="pro-content" class="card-content list-content"></ul>
+                </div>
+
+                <div class="card glass-panel con-card">
+                    <div class="card-header">
+                        <span class="icon con-icon">👎</span>
+                        <h2>Arguments Against</h2>
+                    </div>
+                    <ul id="con-content" class="card-content list-content"></ul>
+                </div>
+
+                <div class="card glass-panel questions-card">
+                    <div class="card-header">
+                        <span class="icon">❓</span>
+                        <h2>Discussion Questions</h2>
+                    </div>
+                    <ol id="questions-content" class="card-content list-content"></ol>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
